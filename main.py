@@ -14,16 +14,13 @@ from helper_functions import save_df_as_xlsx
 
 # --- Configuration ---
 WEBSITES = [
-    "https://www.hydrogenfuelnews.com",
-    "https://h2lac.org/noticias",
-    "https://www.globalhydrogenreview.com",
-    "https://www.elpais.com.uy/sostenible",
-    "https://bioenergytimes.com/",
-    "https://www.hydrogeninsight.com/latest",
-    "https://www.energiaestrategica.com/"
+    "https://www.europapress.es/",
+    "https://www.ace-cargadores.com/",
+    "https://www.cadenadesuministro.es/",
+    "https://www.diarioelcanal.com/",
 ]
 
-KEYWORDS_FOR_FILTERING_NEWS = ["hidrógeno", "energía", "sostenible", "renovable", "hydrogen", "energy", "sustainable", "renewable"]
+KEYWORDS_FOR_FILTERING_NEWS = ["transporte", "carga", "movilidad", "puerto"]
 MAX_NEWS_PER_SOURCE = 20
 RATING_THRESHOLD = 0.45
 MODEL_CHECKPOINT = "V1_smallest_val_loss.pt"
