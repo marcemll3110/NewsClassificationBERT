@@ -1,5 +1,5 @@
 # Use official Python runtime as base image
-FROM python
+FROM python:3.13
 
 # Install uv
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /bin/uv
@@ -13,8 +13,8 @@ COPY pyproject.toml uv.lock* ./
 # Install dependencies
 RUN uv sync --frozen --no-cache
 
-# Create output directory
-RUN mkdir -p /app/output
+# Create news directory
+RUN mkdir -p /app/news
 
 
 # Copy the rest of your app

@@ -49,7 +49,7 @@ def main(filter_with_bert=True, keywords=None):
     excel_path = os.path.join(NEWS_FOLDER, f"{today_str}_news.xlsx")
     filtered_excel_path = os.path.join(NEWS_FOLDER, f"{today_str}_filtered_news.xlsx")
     
-    if filter_with_bert == False:
+    if not filter_with_bert:
         # Save unfiltered news to Excel
         save_df_as_xlsx(news_df, excel_path)
         print("News saved to:", excel_path)
@@ -80,6 +80,6 @@ def main(filter_with_bert=True, keywords=None):
 
 
 if __name__ == "__main__":
-    main(filter_with_bert=True, keywords=KEYWORDS_FOR_FILTERING_NEWS)  # Set to False to skip BERT filtering
+    main(filter_with_bert=False, keywords=KEYWORDS_FOR_FILTERING_NEWS)  # Set to False to skip BERT filtering
 
 
